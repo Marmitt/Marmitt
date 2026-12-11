@@ -16,25 +16,25 @@ Software developer from Brazil, now focused on **Cloud and DevOps**.
   
   
 ### 🧰 Toolbox
-  
-  <p align="left">
-    <img height='50em' src="https://abrudz.github.io/logos/Python.svg">
-    <img height='50em' src="https://cdn.worldvectorlogo.com/logos/html-1.svg">
-    <img height='50em' src='https://cdn.worldvectorlogo.com/logos/css-3.svg'>
-    <img height='50em' src="https://cdn.worldvectorlogo.com/logos/logo-javascript.svg">
-    <img height='50em' src="https://cdn.worldvectorlogo.com/logos/react-2.svg">
-    <img height='50em' src="https://abrudz.github.io/logos/TypeScript.svg">
-    <img height='50em' src="https://abrudz.github.io/logos/CPlusPlus.svg">
-    <img height='50em' src="https://abrudz.github.io/logos/CSharp.svg">
-  </p>
  
+**Cloud & DevOps**
  
-### 📱 Socials
-  
-<p align="left">
-    <a href="https://www.linkedin.com/in/mateusmarmitt" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/color/48/000000/linkedin.png"/> </a>
-    <a href="https://github.com/Marmitt" target="_blank"> <img src="https://img.icons8.com/ios-glyphs/48/000000/github.png"/> </a>
-</p>
+<img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,githubactions,linux" alt="AWS, Terraform, Docker, Kubernetes, GitHub Actions, Linux" />
+ 
+**Development**
+ 
+<img src="https://skillicons.dev/icons?i=py,ts,js,react,html,css,cs,cpp" alt="Python, TypeScript, JavaScript, React, HTML, CSS, C#, C++" />
+ 
+### 🎓 Certifications & study
+ 
+- AWS Certified Cloud Practitioner
+- Advanced Diploma in IT (Australia)
+- Diploma in IT (Brazil)
+ 
+### 📫 Get in touch
+ 
+[LinkedIn](https://www.linkedin.com/in/mateusmarmitt) · [lmateus.marmitt@gmail.com](mailto:lmateus.marmitt@gmail.com)
+
 
 
  
