@@ -28,7 +28,10 @@ I spent a few years in Sydney and I am now back home, open to **remote roles**.
  
 ### 📫 Get in touch
  
-[LinkedIn](https://www.linkedin.com/in/mateusmarmitt) · [lmateus.marmitt@gmail.com](mailto:lmateus.marmitt@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/mateusmarmitt"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:lmateus.marmitt@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email: lmateus.marmitt@gmail.com" /></a>
+</p>
 
 
 
