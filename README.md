@@ -1,6 +1,6 @@
 # Hi, I am Mateus Marmitt 👋
  
-A software developer from Brazil, focused on **Cloud and DevOps**.
+A Software Engineer from Brazil, focused on **Cloud and DevOps**.
 
 I spent a few years in Sydney and I am now back home, open to **remote roles**.
 
