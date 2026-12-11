@@ -1,19 +1,13 @@
-### Welcome to my profile!
+# Hi, I am Mateus Marmitt 👋
+ 
+A software developer from Brazil, focused on **Cloud and DevOps**.
 
-Software developer from Brazil, now focused on **Cloud and DevOps**.
-
-- 📚 AWS Certified Cloud Practitioner
-- 📚 Diploma in IT, studied in Brazil
-- 📚 Advanced Diploma in IT, studied in Australia
-- ✉ Open to remote roles: lmateus.marmitt@gmail.com
-  
-  
+I spent a few years in Sydney and I am now back home, open to **remote roles**.
 
 <div>
     <img height="150em" src="https://github-readme-stats-ten-gilt.vercel.app/api?username=Marmitt&show_icons=true&theme=dracula&count_private=true">
     <img height="150em" src="https://github-readme-stats-ten-gilt.vercel.app/api/top-langs/?username=Marmitt&layout=compact&theme=dracula">
-</div>
-  
+</div>  
   
 ### 🧰 Toolbox
  
@@ -30,6 +24,7 @@ Software developer from Brazil, now focused on **Cloud and DevOps**.
 - AWS Certified Cloud Practitioner
 - Advanced Diploma in IT (Australia)
 - Diploma in IT (Brazil)
+
  
 ### 📫 Get in touch
  
